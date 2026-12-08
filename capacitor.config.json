@@ -1,0 +1,11 @@
+{
+  "appId": "dz.education.moussaedoustad",
+  "appName": "مساعد الأستاذ",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
